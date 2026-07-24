@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Management</title>
+
+    <link rel="stylesheet" href="css/style.css">
+
+</head>
+
+<body>
+
+<div class="sidebar">
+
+    <h2>AMS</h2>
+
+    <ul>
+
+        <li><a href="index.html">🏠 Dashboard</a></li>
+        <li><a href="students.html">👨‍🎓 Students</a></li>
+        <li><a href="attendance.html">📅 Attendance</a></li>
+        <li><a href="reports.html">📊 Reports</a></li>
+
+    </ul>
+
+</div>
+
+<div class="main">
+
+    <h1>Student Management</h1>
+
+    <div class="form">
+
+        <input
+            type="text"
+            id="rollNo"
+            placeholder="Roll Number"
+        >
+
+        <input
+            type="text"
+            id="name"
+            placeholder="Student Name"
+        >
+
+        <input
+            type="text"
+            id="department"
+            placeholder="Department"
+        >
+
+        <input
+            type="number"
+            id="year"
+            placeholder="Year"
+        >
+
+        <input
+            type="text"
+            id="section"
+            placeholder="Section"
+        >
+
+        <button onclick="addStudent()">
+            Add Student
+        </button>
+
+    </div>
+
+    <br>
+
+    <table>
+
+        <thead>
+
+            <tr>
+
+                <th>ID</th>
+                <th>Roll No</th>
+                <th>Name</th>
+                <th>Department</th>
+                <th>Year</th>
+                <th>Section</th>
+                <th>Actions</th>
+
+            </tr>
+
+        </thead>
+
+        <tbody id="studentTable">
+
+        </tbody>
+
+    </table>
+
+</div>
+
+<script src="js/students.js"></script>
+
+</body>
+
+</html>
