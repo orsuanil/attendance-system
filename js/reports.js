@@ -1,4 +1,4 @@
-const ATTENDANCE_API = "http://localhost:8081/attendance";
+const ATTENDANCE_API = "/attendance";
 
 let attendanceData = [];
 

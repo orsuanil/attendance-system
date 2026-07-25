@@ -1,11 +1,11 @@
-const API = "http://localhost:8081/students";
+const API_URL = "/students";
 
 let editingId = null;
 
 // Load Students
 async function loadStudents() {
 
-    const response = await fetch(API);
+  const response = await fetch(API_URL);
     const students = await response.json();
 
     const table = document.getElementById("studentTable");
@@ -72,7 +72,7 @@ async function addStudent() {
 
     };
 
-    const url = editingId ? API + "/" + editingId : API;
+   const url = editingId ? API_URL + "/" + editingId : API_URL;
     const method = editingId ? "PUT" : "POST";
 
     await fetch(url, {
@@ -104,7 +104,7 @@ async function addStudent() {
 // Delete Student
 async function deleteStudent(id) {
 
-    await fetch(API + "/" + id, {
+await fetch(API_URL + "/" + id, {
 
         method: "DELETE"
 
