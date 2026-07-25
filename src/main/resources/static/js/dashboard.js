@@ -1,6 +1,5 @@
-const STUDENT_API = "http://localhost:8081/students";
-const ATTENDANCE_API = "http://localhost:8081/attendance";
-
+const STUDENT_API = "/students";
+const ATTENDANCE_API = "/attendance";
 async function loadDashboard(){
 
     const studentResponse = await fetch(STUDENT_API);
