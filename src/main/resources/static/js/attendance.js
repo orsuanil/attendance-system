@@ -1,9 +1,9 @@
-const STUDENT_API = "http://localhost:8081/students";
-const ATTENDANCE_API = "http://localhost:8081/attendance";
+const API_URL = "/students";
+const ATTENDANCE_API = "/attendance";
 
 async function loadStudents() {
 
-    const response = await fetch(STUDENT_API);
+    const response = await fetch(API_URL);
     const students = await response.json();
 
     const table = document.getElementById("studentAttendanceTable");
